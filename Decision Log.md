@@ -1,5 +1,16 @@
 # ebInterface 7.0 Decision Log
 
+## Workshop 6, 3.12.2026
+
+* Start mit Issue 51
+* Issue https://github.com/austriapro/ebi7/issues/41 fehlt noch
+
+## Workshop 5, 19.11.2026
+
+* Task PH: https://github.com/austriapro/ebi7/issues/37 - informiere TC 434
+
+## Workshop 4, 5.11.2026
+
 ## Workshop 3, 22.10.2026
 
 * Präsentation ÖBB zur Vermittlungs-Problematik
