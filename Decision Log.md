@@ -1,5 +1,9 @@
 # ebInterface 7.0 Decision Log
 
+## Workshop 7, 17.12.2026
+
+* Start mit Issue 72
+
 ## Workshop 6, 3.12.2026
 
 * Start mit Issue 51
