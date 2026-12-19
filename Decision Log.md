@@ -1,5 +1,9 @@
 # ebInterface 7.0 Decision Log
 
+## Workshop 8, xx.01.2027
+
+* Start mit den Issues die "status:finding" haben
+
 ## Workshop 7, 17.12.2026
 
 * Start mit Issue 72
